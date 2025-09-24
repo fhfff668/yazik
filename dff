@@ -1,0 +1,24 @@
+import random
+def grandma_simulation():
+    print("ЧЕГО СКАЗАТЬ-ТО ХОТЕЛ, МИЛОК?!") 
+    consecutive_poka = 0    
+    while True:
+        user_input = input("> ").strip()
+        if not user_input.endswith("!"):
+            print("АСЬ?! ГОВОРИ ГРОМЧЕ, ВНУЧЕК!")
+            consecutive_poka = 0
+        else:
+            if user_input.lower() == "пока!":
+                consecutive_poka += 1
+                if consecutive_poka == 3:
+                    print("ДО СВИДАНИЯ, МИЛЫЙ!")
+                    break
+                else:
+                    year = random.randint(1930, 1950)
+                    print(f"НЕТ, НИ РАЗУ С {year} ГОДА!")
+            else:
+                
+                consecutive_poka = 0
+                year = random.randint(1930, 1950)
+                print(f"НЕТ, НИ РАЗУ С {year} ГОДА!")
+grandma_simulation()
